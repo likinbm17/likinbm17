@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Likin 👋
 
-<!--
-**likinbm17/likinbm17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MCA Student  
+💻 Aspiring Data Analyst & Full Stack Developer  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Skills
+- Python  
+- Java  
+- C  
+- HTML, CSS, JavaScript  
+- MySQL  
+
+---
+
+## 📌 Projects
+🔹 Vehicle Robbery Detection System  
+🔹 College Event Management System  
+
+---
+
+## 🌱 Currently Learning
+- Data Analysis  
+- Machine Learning  
+- Full Stack Development  
+
+---
+
+## 📫 Connect with me
+- LinkedIn: https://www.linkedin.com/in/likin-b-m-9594772b5
