@@ -1,0 +1,53 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-label="Likin B M — Software Developer, AI and IoT">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#080d1b"/>
+      <stop offset=".55" stop-color="#101b35"/>
+      <stop offset="1" stop-color="#102a40"/>
+    </linearGradient>
+    <linearGradient id="accent">
+      <stop stop-color="#38bdf8"/>
+      <stop offset=".5" stop-color="#818cf8"/>
+      <stop offset="1" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#38bdf8" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#8ab4e0" stroke-opacity=".09"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1200" height="360" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="360" fill="url(#bg)"/>
+    <rect width="1200" height="360" fill="url(#grid)"/>
+    <ellipse cx="920" cy="180" rx="310" ry="230" fill="url(#glow)"/>
+    <g fill="none" stroke="url(#accent)">
+      <circle cx="940" cy="180" r="112" stroke-width="1" opacity=".3"/>
+      <circle cx="940" cy="180" r="87" stroke-width="2" stroke-dasharray="70 14 8 14" opacity=".8">
+        <animateTransform attributeName="transform" type="rotate" from="0 940 180" to="360 940 180" dur="24s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="940" cy="180" r="65" stroke-width="1.5" stroke-dasharray="4 8" opacity=".7">
+        <animateTransform attributeName="transform" type="rotate" from="360 940 180" to="0 940 180" dur="18s" repeatCount="indefinite"/>
+      </circle>
+      <path d="M940 131l42 24v49l-42 25-42-25v-49z M898 155l42 25 42-25 M940 180v49" stroke-width="2"/>
+      <path d="M730 75h65l34 34h45 M730 285h65l34-34h45 M1010 110h66l35-35h89 M1010 250h66l35 35h89" opacity=".5"/>
+    </g>
+    <g fill="#67e8f9">
+      <circle cx="730" cy="75" r="4"/>
+      <circle cx="730" cy="285" r="4"/>
+      <circle cx="1111" cy="75" r="4"/>
+      <circle cx="1111" cy="285" r="4"/>
+    </g>
+    <rect x="60" y="62" width="5" height="226" rx="2" fill="url(#accent)"/>
+    <g font-family="Segoe UI,Arial,sans-serif">
+      <text x="88" y="94" fill="#67e8f9" font-size="16" letter-spacing="4">MCA · SOFTWARE DEVELOPMENT</text>
+      <text x="82" y="181" fill="#f8fafc" font-size="76" font-weight="700" letter-spacing="2">Likin B M</text>
+      <text x="88" y="229" fill="#cbd5e1" font-size="24">Full-Stack  /  AI Applications  /  IoT</text>
+      <text x="88" y="275" fill="#94a3b8" font-size="17" letter-spacing="2">BUILD  ·  CONNECT  ·  INNOVATE</text>
+    </g>
+    <rect x="0" y="354" width="1200" height="6" fill="url(#accent)"/>
+  </g>
+</svg>
