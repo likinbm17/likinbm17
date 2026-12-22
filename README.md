@@ -1,134 +1,78 @@
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:2563eb&height=180&section=header&text=Likin%20B%20M&fontSize=48&fontColor=ffffff&desc=Software%20Developer%20%7C%20AI%20%26%20IoT&descSize=18&descAlignY=75" alt="Likin B M — Software Developer, AI and IoT" />
+<img src="./assets/cinematic-header.svg" width="100%" alt="Likin B M — Software Development, AI and IoT" />
 
-**MCA student · Full-stack development · Embedded systems**
+<br />
 
-I build software that connects web and mobile apps, AI services, and IoT devices.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;AI-Assisted+Application+Developer;Embedded+Systems+%26+IoT;Flutter+%26+Mobile+Development" alt="Rotating developer specialties" />
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20website-2563eb?style=for-the-badge&logo=netlify&logoColor=white)](https://likinbmportfolio.netlify.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/likin-b-m-9594772b5)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:likinbm17@gmail.com)
+<p>
+  <a href="https://likinbmportfolio.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-Visit%20Website-2563EB?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/likin-b-m-9594772b5"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:likinbm17@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
 </div>
 
+---
+
 ## About me
 
-- Pursuing MCA at Vivekananda College of Engineering and Technology, Puttur.
+- Pursuing an MCA at Vivekananda College of Engineering and Technology, Puttur.
 - Building full-stack applications, AI-assisted tools, and ESP32-based systems.
 - Completed a three-month web development internship at Accolade.
 - Interested in software developer and full-stack developer opportunities.
 
 ## Tech stack
 
-**Languages**
+### Programming languages
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,c,dart,js,php&theme=dark" alt="Python, Java, C, Dart, JavaScript and PHP" />
+</p>
 
-**Web & mobile**
+### Web, mobile and databases
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,flask,flutter,mysql,mongodb&theme=dark" alt="HTML, CSS, Flask, Flutter, MySQL and MongoDB" />
+</p>
 
-**AI, IoT & tools**
+### Development tools and embedded systems
 
-![Gemini API](https://img.shields.io/badge/Gemini%20API-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
-![Arduino IDE](https://img.shields.io/badge/Arduino%20IDE-00979D?style=flat-square&logo=arduino&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,arduino,raspberrypi&theme=dark" alt="Git, GitHub, VS Code, Arduino and Raspberry Pi" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/ESP32-Embedded%20Systems-111827?style=flat-square&logo=espressif&logoColor=white" alt="ESP32" />
+  <img src="https://img.shields.io/badge/Google%20Gemini-AI%20API-4285F4?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini AI API" />
+  <img src="https://img.shields.io/badge/REST-API%20Integration-0F766E?style=flat-square" alt="REST API integration" />
+</p>
 
 ## Featured projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### SMART-MOVE
-**Intelligent assistive wheelchair**
-
-ESP32-based wheelchair prototype with gesture, voice, and app control, obstacle and drop detection, and caretaker alerts.
-
-`ESP32` `Flutter` `ESP-NOW` `IoT`
-
-</td>
-<td width="50%" valign="top">
-
-### AgriPhytoRx AI
-**Smart agriculture**
-
-AI-assisted plant disease diagnosis from leaf images, with treatment recommendations, weather information, and multilingual support.
-
-`Python` `Flask` `Gemini API` `MySQL`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### SkillSync AI
-**Human skill exchange**
-
-A platform for learners and mentors to exchange skills, share resources, and receive AI-assisted skill recommendations.
-
-`PHP` `JavaScript` `MySQL`
-
-</td>
-<td width="50%" valign="top">
-
-### Vehicle Robbery Detection & Management System
-**Web application**
-
-A vehicle theft reporting and management system with administrative dashboards and police approval workflows.
-
-`Python` `PHP` `MySQL`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### College Event Management System
-**Web application**
-
-A platform for event registration, student dashboards, feedback, and administrative event management.
-
-`PHP` `HTML` `CSS` `MySQL`
-
-</td>
-<td width="50%" valign="top">
-
-### Lost & Find Hub
-**Mobile application**
-
-A Flutter application for reporting and finding lost items, backed by a Node.js and Express API.
-
-`Flutter` `Dart` `Node.js` `MongoDB`
-
-</td>
-</tr>
-</table>
+| Project | What I built |
+| :--- | :--- |
+| **SMART-MOVE** | Assistive wheelchair prototype with gesture control, obstacle and drop detection, ESP32 communication, and a Flutter caretaker app. |
+| **AgriPhytoRx AI** | AI-assisted plant disease diagnosis using Gemini APIs, with weather analysis, multilingual support, and PDF reports. |
+| **SkillSync AI** | Full-stack skill exchange platform with AI-assisted matching, messaging, and a learning resource vault. |
+| **Vehicle Robbery Detection & Management System** | Web application for vehicle theft reporting, tracking, and administrative management. |
+| **Lost & Find Hub** | Flutter application connected to a Node.js, Express, and MongoDB backend. |
 
 ## Achievements
 
-- **1st place** – Start-Up Event, Semaphore 2K26, NMAM Institute of Technology, Nitte.
-- **1st place, three times** – Web Designing competitions, MCA Ankuram Association.
-- **1st place** – Brain Storm event, Tech Utsav.
-- **Runner-up** – Reels Making Competition, Chakravyuha Youth Carnival 2K26.
+- **1st place** — Start-Up event, Semaphore 2K26, NMAM Institute of Technology.
+- **1st place, three times** — Web Designing competitions, MCA association.
+- **1st place** — Brain Storm event, Tech Utsav.
+- **Runner-up** — Reels Making competition, Chakravyuha Youth Carnival 2K26.
 
 ## GitHub activity
 
 <div align="center">
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=likinbm17&theme=github-compact&hide_border=true" alt="Contribution activity graph" />
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=likinbm17&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub statistics" />
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=likinbm17&layout=compact&theme=github_dark&hide_border=true" alt="Languages used in public repositories" />
 
 </div>
 
@@ -138,8 +82,7 @@ A Flutter application for reporting and finding lost items, backed by a Node.js 
 
 **Open to software development opportunities**
 
-[Portfolio](https://likinbmportfolio.netlify.app/) ·
-[LinkedIn](https://www.linkedin.com/in/likin-b-m-9594772b5) ·
-[Email](mailto:likinbm17@gmail.com)
+<a href="https://likinbmportfolio.netlify.app/">Explore my portfolio</a> ·
+<a href="https://www.linkedin.com/in/likin-b-m-9594772b5">Connect on LinkedIn</a>
 
 </div>
